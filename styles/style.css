@@ -68,7 +68,9 @@ a:visited {
    texto secundario 1.125rem.
    ========================================================= */
 .slide {
-    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1.5rem;
@@ -101,14 +103,19 @@ a:visited {
     margin-bottom: 6px;
 }
 
-/* Columnas: los hijos de <main> se colocan en fila */
+/* Texto y capturas en fila, juntos y centrados en la pantalla.
+   El margen de abajo deja sitio a la barra de navegación. */
 .columnas {
+    flex: 1;
     display: flex;
-    padding: 12px 40px 0 40px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 70px;
+    padding: 0 40px;
 }
 
 .texto {
-    flex: 1;
+    width: 36vw;
     margin-right: 32px;
 }
 
@@ -117,9 +124,11 @@ a:visited {
     margin: 0;
 }
 
+/* Crecen con el ancho de la pantalla (vw) sin pasarse de alto (vh) */
 .slide img {
     width: auto;
-    height: 400px;
+    height: 26vw;
+    max-height: 58vh;
     border: 1px solid #2f3542;
     border-radius: 14px;
 }
@@ -127,4 +136,57 @@ a:visited {
 .capturas figcaption {
     font-size: 1.125rem;
     color: #c4c7cf;
+}
+
+/* Pantallas más anchas que el proyector: la letra crece con el ancho,
+   para que la card se vea igual de llena */
+@media (min-width: 1281px) {
+    .slide {
+        font-size: 1.875vw;
+    }
+
+    .slide h1 {
+        font-size: 3.4vw;
+    }
+
+    .slide h2 {
+        font-size: 1.875vw;
+    }
+
+    .capturas figcaption {
+        font-size: 1.4vw;
+    }
+}
+
+/* Móvil: el texto arriba y las capturas debajo, en una fila */
+@media (max-width: 1000px) {
+    .slide header {
+        padding: 16px 20px 0 20px;
+    }
+
+    .slide h1 {
+        font-size: 2.5rem;
+    }
+
+    .columnas {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        margin-bottom: 90px;
+        padding: 12px 20px 0 20px;
+    }
+
+    .texto {
+        width: auto;
+        margin-right: 0;
+    }
+
+    .slide img {
+        height: 40vw;
+        max-height: none;
+    }
+
+    .slide nav {
+        width: 100px;
+    }
 }
