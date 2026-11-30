@@ -59,3 +59,72 @@ a:visited {
     stroke: gray;
     cursor: not-allowed;
 }
+
+/* =========================================================
+   Cards 10 y 11
+   Todo cuelga de la clase .slide (en <body>) para no afectar
+   al resto de cards. Los colores son los de nuestro Figma.
+   Mínimos del enunciado: título 2.5rem, texto 1.5rem,
+   texto secundario 1.125rem.
+   ========================================================= */
+.slide {
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    color: #ffffff;
+    background-color: #0b0d13;
+}
+
+.slide header {
+    padding: 16px 40px 0 40px;
+}
+
+.slide h1 {
+    margin: 0;
+    font-size: 2.75rem;
+}
+
+.slide h2 {
+    margin: 0 0 6px 0;
+    font-size: 1.5rem;
+    color: #88a2f2;
+}
+
+.slide p,
+.slide ul,
+.slide ol {
+    margin: 0 0 12px 0;
+}
+
+.slide li {
+    margin-bottom: 6px;
+}
+
+/* Columnas: los hijos de <main> se colocan en fila */
+.columnas {
+    display: flex;
+    padding: 12px 40px 0 40px;
+}
+
+.texto {
+    flex: 1;
+    margin-right: 32px;
+}
+
+/* Capturas reales del sketch, de Figma y del HTML */
+.capturas {
+    margin: 0;
+}
+
+.slide img {
+    width: auto;
+    height: 400px;
+    border: 1px solid #2f3542;
+    border-radius: 14px;
+}
+
+.capturas figcaption {
+    font-size: 1.125rem;
+    color: #c4c7cf;
+}
