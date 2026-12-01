@@ -60,6 +60,10 @@ a:visited {
     cursor: not-allowed;
 }
 
+.big-text {
+    font-size: 3rem;
+}
+
 /* =========================================================
    Cards 10 y 11
    Todo cuelga de la clase .slide (en <body>) para no afectar
@@ -155,38 +159,5 @@ a:visited {
 
     .capturas figcaption {
         font-size: 1.4vw;
-    }
-}
-
-/* Móvil: el texto arriba y las capturas debajo, en una fila */
-@media (max-width: 1000px) {
-    .slide header {
-        padding: 16px 20px 0 20px;
-    }
-
-    .slide h1 {
-        font-size: 2.5rem;
-    }
-
-    .columnas {
-        flex-direction: column;
-        justify-content: flex-start;
-        align-items: stretch;
-        margin-bottom: 90px;
-        padding: 12px 20px 0 20px;
-    }
-
-    .texto {
-        width: auto;
-        margin-right: 0;
-    }
-
-    .slide img {
-        height: 40vw;
-        max-height: none;
-    }
-
-    .slide nav {
-        width: 100px;
     }
 }
