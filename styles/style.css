@@ -10,7 +10,7 @@ card {
 }
 
 nav {
-    position: fixed;
+    /*position: fixed;
   bottom: 0;
   left: 0;
 
@@ -27,9 +27,137 @@ nav {
   border-top: 2px solid #8d8a8a;
   border-radius: 12px 12px 0 0;
 
-  z-index: 100;
+  z-index: 100;*/
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 7vw;
+  height: 50px;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0,0,0,0.8);
+  border: 1px solid rgba(255,255,255,0.65);
+  border-radius: 20px;
+  corner-shape: superellipse(1.5);
+
+  display: flex;
+  gap: 10px;
+
 }
 
 a {
     text-decoration: none;
+    color: white;
+}
+a:visited {
+    color: white;
+
+    text-decoration: none;
+}
+.nav-last svg {
+    stroke: gray;
+    cursor: not-allowed;
+}
+
+.big-text {
+    font-size: 3rem;
+}
+
+/* =========================================================
+   Cards 10 y 11
+   Todo cuelga de la clase .slide (en <body>) para no afectar
+   al resto de cards. Los colores son los de nuestro Figma.
+   Mínimos del enunciado: título 2.5rem, texto 1.5rem,
+   texto secundario 1.125rem.
+   ========================================================= */
+.slide {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    color: #ffffff;
+    background-color: #0b0d13;
+}
+
+.slide header {
+    padding: 16px 40px 0 40px;
+}
+
+.slide h1 {
+    margin: 0;
+    font-size: 2.75rem;
+}
+
+.slide h2 {
+    margin: 0 0 6px 0;
+    font-size: 1.5rem;
+    color: #88a2f2;
+}
+
+.slide p,
+.slide ul,
+.slide ol {
+    margin: 0 0 12px 0;
+}
+
+.slide li {
+    margin-bottom: 6px;
+}
+
+/* Texto y capturas en fila, juntos y centrados en la pantalla.
+   El margen de abajo deja sitio a la barra de navegación. */
+.columnas {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 70px;
+    padding: 0 40px;
+}
+
+.texto {
+    width: 36vw;
+    margin-right: 32px;
+}
+
+/* Capturas reales del sketch, de Figma y del HTML */
+.capturas {
+    margin: 0;
+}
+
+/* Crecen con el ancho de la pantalla (vw) sin pasarse de alto (vh) */
+.slide img {
+    width: auto;
+    height: 26vw;
+    max-height: 58vh;
+    border: 1px solid #2f3542;
+    border-radius: 14px;
+}
+
+.capturas figcaption {
+    font-size: 1.125rem;
+    color: #c4c7cf;
+}
+
+/* Pantallas más anchas que el proyector: la letra crece con el ancho,
+   para que la card se vea igual de llena */
+@media (min-width: 1281px) {
+    .slide {
+        font-size: 1.875vw;
+    }
+
+    .slide h1 {
+        font-size: 3.4vw;
+    }
+
+    .slide h2 {
+        font-size: 1.875vw;
+    }
+
+    .capturas figcaption {
+        font-size: 1.4vw;
+    }
 }

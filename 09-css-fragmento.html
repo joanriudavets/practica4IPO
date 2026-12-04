@@ -1,16 +1,46 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Card 09 - CSS Fragmento</title>
-    <link rel="stylesheet" href="styles/style.css">
+  <meta charset="utf-8">
+  <title>Card 9 - Fragment de CSS</title>
+  <link rel="stylesheet" href="styles/style.css">
 </head>
-<body>
-
-
-<nav>
-    <a href="08-figma-a-css.html">Pagina Anterior</a> <a href="10-dificultades.html">Pagina Seguent</a>
+<body class="slide">
+  <header>
+    <h1>Fragment de CSS</h1>
+  </header>
+  <main class="columnas">
+    <div class="texto">
+      <ul>
+        <li>Selectors: les classes .columnas i .texto.</li>
+        <li>.columnas s'aplica a l'element main.</li>
+        <li>.texto s'aplica al div amb el text.</li>
+        <li>display flex posa text i captura en fila, centrats.</li>
+        <li>El margin-bottom deixa lloc a la barra de navegació.</li>
+      </ul>
+    </div>
+    <div class="capturas">
+      <pre class="codigo">.columnas {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 70px;
+    padding: 0 40px;
+}
+.texto {
+    width: 36vw;
+    margin-right: 32px;
+}</pre>
+    </div>
+  </main>
+  <nav>
+    <a href="08-figma-a-css.html" aria-label="Anterior">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left preview-icon"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+    </a>
+    <a href="10-dificultades.html" aria-label="Siguiente">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right preview-icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    </a>
   </nav>
 </body>
 </html>
