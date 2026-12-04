@@ -8,26 +8,12 @@ card {
     margin-left: auto;
     margin-right: auto;
 }
-
+.big{
+  width: 600px;
+  height: 900px;
+}
 nav {
-    /*position: fixed;
-  bottom: 0;
-  left: 0;
-
-  width: 100%;
-  box-sizing: border-box;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-
-  padding: 14px 20px;
-  background-color: #9b9797;
-  border-top: 2px solid #8d8a8a;
-  border-radius: 12px 12px 0 0;
-
-  z-index: 100;*/
+    
   position: fixed;
   bottom: 10px;
   left: 50%;
@@ -64,13 +50,7 @@ a:visited {
     font-size: 3rem;
 }
 
-/* =========================================================
-   Cards 10 y 11
-   Todo cuelga de la clase .slide (en <body>) para no afectar
-   al resto de cards. Los colores son los de nuestro Figma.
-   Mínimos del enunciado: título 2.5rem, texto 1.5rem,
-   texto secundario 1.125rem.
-   ========================================================= */
+
 .slide {
     display: flex;
     flex-direction: column;
@@ -107,8 +87,6 @@ a:visited {
     margin-bottom: 6px;
 }
 
-/* Texto y capturas en fila, juntos y centrados en la pantalla.
-   El margen de abajo deja sitio a la barra de navegación. */
 .columnas {
     flex: 1;
     display: flex;
@@ -123,12 +101,11 @@ a:visited {
     margin-right: 32px;
 }
 
-/* Capturas reales del sketch, de Figma y del HTML */
+
 .capturas {
     margin: 0;
 }
 
-/* Crecen con el ancho de la pantalla (vw) sin pasarse de alto (vh) */
 .slide img {
     width: auto;
     height: 26vw;
@@ -142,8 +119,6 @@ a:visited {
     color: #c4c7cf;
 }
 
-/* Pantallas más anchas que el proyector: la letra crece con el ancho,
-   para que la card se vea igual de llena */
 @media (min-width: 1281px) {
     .slide {
         font-size: 1.875vw;
